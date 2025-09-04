@@ -20,6 +20,7 @@ use Automattic\WooCommerce\EmailEditor\Integrations\Core\Renderer\Blocks\Group;
 use Automattic\WooCommerce\EmailEditor\Integrations\Core\Renderer\Blocks\Image;
 use Automattic\WooCommerce\EmailEditor\Integrations\Core\Renderer\Blocks\List_Block;
 use Automattic\WooCommerce\EmailEditor\Integrations\Core\Renderer\Blocks\List_Item;
+use Automattic\WooCommerce\EmailEditor\Integrations\Core\Renderer\Blocks\Product_Collection;
 use Automattic\WooCommerce\EmailEditor\Integrations\Core\Renderer\Blocks\Quote;
 use Automattic\WooCommerce\EmailEditor\Integrations\Core\Renderer\Blocks\Social_Link;
 use Automattic\WooCommerce\EmailEditor\Integrations\Core\Renderer\Blocks\Social_Links;
@@ -49,6 +50,7 @@ class Initializer {
 		'core/social-links',
 		'core/site-logo',
 		'core/site-title',
+		'woocommerce/product-collection',
 	);
 
 	/**
@@ -181,6 +183,9 @@ class Initializer {
 				break;
 			case 'core/social-links':
 				$renderer = new Social_Links();
+				break;
+			case 'woocommerce/product-collection':
+				$renderer = new Product_Collection();
 				break;
 			default:
 				$renderer = new Fallback();
