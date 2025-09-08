@@ -32,6 +32,10 @@
 			"options": {
 				"symlink": false
 			}
+		},
+		{
+			"type": "vcs",
+			"url": "https://github.com/WordPress/abilities-api"
 		}
 	],
 	"require": {
@@ -49,7 +53,7 @@
 		"woocommerce/action-scheduler": "3.9.3",
 		"woocommerce/blueprint": "*",
 		"woocommerce/email-editor": "1.4.2",
-		"wordpress/abilities-api": "^0.1.1"
+		"wordpress/abilities-api": "dev-add/client-library"
 	},
 	"require-dev": {
 		"automattic/jetpack-changelogger": "^3.3.0",

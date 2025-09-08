@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "41e229864536946c8f7731eb30d57f2a",
+    "content-hash": "f14891b25789c30557d3ad9ea1526e1c",
     "packages": [
         {
             "name": "automattic/block-delimiter",
@@ -371,16 +371,16 @@
         },
         {
             "name": "automattic/jetpack-connection",
-            "version": "v6.18.1",
+            "version": "v6.18.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Automattic/jetpack-connection.git",
-                "reference": "3ebd14d8570657b888d28bd4f4a708f6d7273344"
+                "reference": "020f5a5e986c7e88d597b8c7b83f38148082ee0d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Automattic/jetpack-connection/zipball/3ebd14d8570657b888d28bd4f4a708f6d7273344",
-                "reference": "3ebd14d8570657b888d28bd4f4a708f6d7273344",
+                "url": "https://api.github.com/repos/Automattic/jetpack-connection/zipball/020f5a5e986c7e88d597b8c7b83f38148082ee0d",
+                "reference": "020f5a5e986c7e88d597b8c7b83f38148082ee0d",
                 "shasum": ""
             },
             "require": {
@@ -388,7 +388,7 @@
                 "automattic/jetpack-admin-ui": "^0.5.11",
                 "automattic/jetpack-assets": "^4.3.5",
                 "automattic/jetpack-constants": "^3.0.8",
-                "automattic/jetpack-redirect": "^3.0.8",
+                "automattic/jetpack-redirect": "^3.0.9",
                 "automattic/jetpack-roles": "^3.0.8",
                 "automattic/jetpack-status": "^6.0.3",
                 "php": ">=7.2"
@@ -441,9 +441,9 @@
             ],
             "description": "Everything needed to connect to the Jetpack infrastructure",
             "support": {
-                "source": "https://github.com/Automattic/jetpack-connection/tree/v6.18.1"
+                "source": "https://github.com/Automattic/jetpack-connection/tree/v6.18.5"
             },
-            "time": "2025-08-18T15:25:41+00:00"
+            "time": "2025-09-01T13:50:37+00:00"
         },
         {
             "name": "automattic/jetpack-constants",
@@ -499,24 +499,24 @@
         },
         {
             "name": "automattic/jetpack-redirect",
-            "version": "v3.0.8",
+            "version": "v3.0.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Automattic/jetpack-redirect.git",
-                "reference": "876617673a655797178a4c35d9676000829432df"
+                "reference": "afb74d7c2ae46863c2af46b5703cf1c8728e6a5d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Automattic/jetpack-redirect/zipball/876617673a655797178a4c35d9676000829432df",
-                "reference": "876617673a655797178a4c35d9676000829432df",
+                "url": "https://api.github.com/repos/Automattic/jetpack-redirect/zipball/afb74d7c2ae46863c2af46b5703cf1c8728e6a5d",
+                "reference": "afb74d7c2ae46863c2af46b5703cf1c8728e6a5d",
                 "shasum": ""
             },
             "require": {
-                "automattic/jetpack-status": "^6.0.0",
+                "automattic/jetpack-status": "^6.0.3",
                 "php": ">=7.2"
             },
             "require-dev": {
-                "automattic/jetpack-changelogger": "^6.0.5",
+                "automattic/jetpack-changelogger": "^6.0.6",
                 "automattic/phpunit-select-config": "^1.0.3",
                 "brain/monkey": "^2.6.2",
                 "yoast/phpunit-polyfills": "^4.0.0"
@@ -546,9 +546,9 @@
             ],
             "description": "Utilities to build URLs to the jetpack.com/redirect/ service",
             "support": {
-                "source": "https://github.com/Automattic/jetpack-redirect/tree/v3.0.8"
+                "source": "https://github.com/Automattic/jetpack-redirect/tree/v3.0.9"
             },
-            "time": "2025-07-21T15:54:58+00:00"
+            "time": "2025-08-25T05:54:15+00:00"
         },
         {
             "name": "automattic/jetpack-roles",
@@ -1564,16 +1564,16 @@
         },
         {
             "name": "wordpress/abilities-api",
-            "version": "v0.1.1",
+            "version": "dev-add/client-library",
             "source": {
                 "type": "git",
                 "url": "https://github.com/WordPress/abilities-api.git",
-                "reference": "21af812bc2dc3677aa71b3a6875dc5407a477adf"
+                "reference": "27c173e0b3c5135dac23a9c37d37779b766fbe9c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/WordPress/abilities-api/zipball/21af812bc2dc3677aa71b3a6875dc5407a477adf",
-                "reference": "21af812bc2dc3677aa71b3a6875dc5407a477adf",
+                "url": "https://api.github.com/repos/WordPress/abilities-api/zipball/27c173e0b3c5135dac23a9c37d37779b766fbe9c",
+                "reference": "27c173e0b3c5135dac23a9c37d37779b766fbe9c",
                 "shasum": ""
             },
             "require": {
@@ -1611,7 +1611,23 @@
                     "includes/bootstrap.php"
                 ]
             },
-            "notification-url": "https://packagist.org/downloads/",
+            "scripts": {
+                "format": [
+                    "phpcbf"
+                ],
+                "lint": [
+                    "phpcs"
+                ],
+                "phpstan": [
+                    "phpstan analyse --memory-limit=1G"
+                ],
+                "test": [
+                    "phpunit --strict-coverage"
+                ],
+                "test-multisite": [
+                    "WP_MULTISITE=1 phpunit --exclude-group=ms-excluded"
+                ]
+            },
             "license": [
                 "GPL-2.0-or-later"
             ],
@@ -1634,7 +1650,7 @@
                 "issues": "https://github.com/WordPress/abilities-api/issues",
                 "source": "https://github.com/WordPress/abilities-api"
             },
-            "time": "2025-09-05T07:28:21+00:00"
+            "time": "2025-09-05T13:36:58+00:00"
         }
     ],
     "packages-dev": [
@@ -2939,16 +2955,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "9.6.24",
+            "version": "9.6.25",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "ea49afa29aeea25ea7bf9de9fdd7cab163cc0701"
+                "reference": "049c011e01be805202d8eebedef49f769a8ec7b7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/ea49afa29aeea25ea7bf9de9fdd7cab163cc0701",
-                "reference": "ea49afa29aeea25ea7bf9de9fdd7cab163cc0701",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/049c011e01be805202d8eebedef49f769a8ec7b7",
+                "reference": "049c011e01be805202d8eebedef49f769a8ec7b7",
                 "shasum": ""
             },
             "require": {
@@ -3022,7 +3038,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/9.6.24"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/9.6.25"
             },
             "funding": [
                 {
@@ -3046,7 +3062,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2025-08-10T08:32:42+00:00"
+            "time": "2025-08-20T14:38:31+00:00"
         },
         {
             "name": "psr/container",
@@ -5516,7 +5532,9 @@
     ],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {},
+    "stability-flags": {
+        "wordpress/abilities-api": 20
+    },
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
