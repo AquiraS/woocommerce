@@ -522,7 +522,7 @@ class WooCommerceProductImporter {
 			if ( $cogs_is_enabled ) {
 				$product->set_cogs_value( (float) $product_data['cost_of_goods'] );
 			} else {
-				// works when cogs is disabled.
+				// Store COGS value directly when feature is disabled.
 				$this->set_cogs_value_direct( $product, (float) $product_data['cost_of_goods'] );
 			}
 		}
